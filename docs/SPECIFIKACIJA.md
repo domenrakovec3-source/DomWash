@@ -288,8 +288,8 @@ Aplikacija bo hranila podatke o uporabnikih, kot so ime, elektronski naslov in u
 
 ```mermaid
 flowchart LR
-    A[‹Zaslon 1›] -->|‹dejanje›| B[‹Zaslon 2›]
-    B -->|‹dejanje›| A
+  A[Zaslon 1] -->|Dejanje| B[Zaslon 2]
+  B -->|Dejanje| A
 ```
 
 ### 4.2 Zasloni
@@ -312,7 +312,7 @@ flowchart LR
 flowchart TB
     U([Uporabnik]) -->|Pregleduje naprave in rezervira termine| APP[DomWash]
     V([Vzdrževalec]) -->|Upravlja naprave in pregleduje okvare| APP
-    APP  |Prijava in upravljanje podatkov| FB[Firebase]
+    APP <--> |Prijava in upravljanje podatkov| FB[Firebase]
 ```
 
 ### 5.2 Vsebniki (C4, raven 2)
